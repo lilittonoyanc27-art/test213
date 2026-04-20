@@ -1,0 +1,5 @@
+{
+  "name": "Voz Española: Master Pronunciation",
+  "description": "Իսպաներենի արտասանության վարժություններ 'hablar', 'comer', 'vivir' բայերով: 50 արտահայտություն, ձայնագրություն և ավտոմատ ստուգում:",
+  "requestFramePermissions": ["microphone"]
+}
